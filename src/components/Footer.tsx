@@ -110,9 +110,23 @@ export function Footer({ onOpenPrivacy, onResetConsent }: FooterProps) {
         </div>
 
         {/* Créditos e Copyright */}
-        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[12px] text-[#E8D8BD]/65">
+        <div className="pt-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[12px] text-[#E8D8BD]/65">
           <p>© 2026 Roberta Martins Odontologia. Todos os direitos reservados.</p>
-          <p>Desenvolvido por Skale Marketing.</p>
+          <a
+            href="https://www.instagram.com/skale.business/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Gestão de tráfego pago e desenvolvimento por Skale Business — Instagram"
+            className="inline-flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-2.5 text-[#E8D8BD]/80 hover:text-[#FFFFFF] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C5A77B]"
+          >
+            <span>Gestão de tráfego pago e desenvolvimento por Skale Business</span>
+            <img
+              src="/assets/aistudio/White_REd_Logo_Skale_e89ff7e1.png"
+              alt="Skale Business"
+              referrerPolicy="no-referrer"
+              className="h-5 sm:h-6 w-auto object-contain shrink-0"
+            />
+          </a>
         </div>
       </div>
     </footer>

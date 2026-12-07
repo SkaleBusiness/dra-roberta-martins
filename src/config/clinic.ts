@@ -44,25 +44,25 @@ export const CLINIC_CONFIG: ClinicConfig = {
   specialtySubtitle: 'Implantes dentários e odontologia estética',
   city: 'Rio Verde',
   state: 'Goiás',
-  whatsappNumber: '5564999999999', // Campo editável: inserir WhatsApp oficial da clínica
-  whatsappDisplay: '(64) 99999-9999 (A confirmar)',
+  whatsappNumber: '556499989700',
+  whatsappDisplay: '+55 64 9998-9700',
   croRegistry: 'CRO-GO · Especialidade em Implantodontia (em confirmação oficial)',
   addressLine: 'Consultório em Rio Verde – Goiás (endereço oficial a confirmar)',
   instagramHandle: '@drarobertamartins',
   instagramUrl: 'https://instagram.com/',
   messages: {
     general:
-      'Olá! Vim pelo site da Dra. Roberta Martins e gostaria de agendar uma avaliação odontológica.',
+      'Olá, vim pelo site e quero agendar uma avaliação com a Dra. Roberta Martins.',
     implants:
-      'Olá! Vim pelo site da Dra. Roberta Martins e gostaria de saber mais sobre implantes dentários.',
+      'Olá, vim pelo site e quero agendar uma avaliação com a Dra. Roberta Martins.',
     veneers:
-      'Olá! Vim pelo site da Dra. Roberta Martins e gostaria de saber mais sobre facetas em resina.',
+      'Olá, vim pelo site e quero agendar uma avaliação com a Dra. Roberta Martins.',
     clinicalCases:
-      'Olá! Vi os tratamentos no site da Dra. Roberta Martins e gostaria de agendar uma avaliação personalizada.',
+      'Olá, vim pelo site e quero agendar uma avaliação com a Dra. Roberta Martins.',
     about:
-      'Olá, Dra. Roberta! Gostaria de agendar uma avaliação odontológica no consultório em Rio Verde.',
+      'Olá, vim pelo site e quero agendar uma avaliação com a Dra. Roberta Martins.',
     finalCta:
-      'Olá! Gostaria de dar o primeiro passo e agendar minha avaliação com a Dra. Roberta Martins.',
+      'Olá, vim pelo site e quero agendar uma avaliação com a Dra. Roberta Martins.',
   },
   tracking: {
     gtmId: import.meta.env.VITE_GTM_ID ?? '',
