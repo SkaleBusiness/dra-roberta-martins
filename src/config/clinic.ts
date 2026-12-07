@@ -80,12 +80,12 @@ export const CLINIC_IMAGES = {
   aboutPortrait: '/assets/aistudio/IMG_9553_ec27cb89.jpg',
   finalCtaPortrait: '/assets/aistudio/IMG_9561_b27d72de.jpg',
   cases: {
-    implantBefore: '/src/assets/images/caso_implante_antes_1795628425447.jpg',
-    implantAfter: '/src/assets/images/caso_implante_depois_1795628409560.jpg',
-    veneerBefore: '/src/assets/images/caso_faceta_antes_1795628409913.jpg',
-    veneerAfter: '/src/assets/images/caso_faceta_depois_1795628410432.jpg',
-    aestheticBefore: '/src/assets/images/caso_estetica_antes_1795628425614.jpg',
-    aestheticAfter: '/src/assets/images/caso_estetica_depois_1795628427043.jpg',
+    facetas01: '/assets/aistudio/1_f48a79cb.png',
+    facetas02: '/assets/aistudio/3_63b54301.png',
+    facetas03: '/assets/aistudio/2_66abac80.png',
+    implantes01: '/assets/aistudio/5_d8c81bc0.png',
+    implantes02: '/assets/aistudio/6_42c09be2.png',
+    implantes03: '/assets/aistudio/4_fb52d0e8.png',
   },
 };
 
@@ -98,107 +98,76 @@ export interface ClinicalCaseItem {
   caseNumber: string;
   title: string;
   description: string;
-  beforeImage: string;
-  afterImage: string;
-  beforeAlt: string;
-  afterAlt: string;
-  imageClassBefore?: string;
-  imageClassAfter?: string;
-  isIllustrativeSimulation: boolean;
+  image: string;
+  imageAlt: string;
 }
 
-/**
- * Espaços preparados para substituição pelas fotografias clínicas reais,
- * devidamente autorizadas pelos pacientes antes da publicação oficial.
- */
 export const CLINICAL_CASES: ClinicalCaseItem[] = [
-  {
-    id: 'implante-unitario',
-    category: 'implantes',
-    categoryLabel: 'Implantes e reabilitação oral',
-    caseNumber: 'Caso 01',
-    title: 'Implante dentário unitário',
-    description:
-      'Reabilitação unitária com coroa cerâmica planejada para integrar-se com naturalidade à arcada.',
-    beforeImage: CLINIC_IMAGES.cases.implantBefore,
-    afterImage: CLINIC_IMAGES.cases.implantAfter,
-    beforeAlt: 'Simulação ilustrativa antes do implante dentário unitário',
-    afterAlt: 'Simulação ilustrativa após coroa sobre implante dentário unitário',
-    isIllustrativeSimulation: true,
-  },
-  {
-    id: 'multiplos-implantes',
-    category: 'implantes',
-    categoryLabel: 'Implantes e reabilitação oral',
-    caseNumber: 'Caso 02',
-    title: 'Reabilitação com múltiplos implantes',
-    description:
-      'Restabelecimento do equilíbrio mastigatório e harmonia estética em múltiplos elementos dentários.',
-    beforeImage: CLINIC_IMAGES.cases.implantBefore,
-    afterImage: CLINIC_IMAGES.cases.implantAfter,
-    beforeAlt: 'Simulação ilustrativa antes de reabilitação com múltiplos implantes',
-    afterAlt: 'Simulação ilustrativa após reabilitação com múltiplos implantes',
-    imageClassBefore: 'scale-[1.08] object-[65%_50%]',
-    imageClassAfter: 'scale-[1.08] object-[65%_50%]',
-    isIllustrativeSimulation: true,
-  },
-  {
-    id: 'protese-protocolo',
-    category: 'implantes',
-    categoryLabel: 'Implantes e reabilitação oral',
-    caseNumber: 'Caso 03',
-    title: 'Prótese protocolo sobre implantes',
-    description:
-      'Solução fixa sobre implantes voltada à recuperação funcional, estabilidade ao mastigar e naturalidade.',
-    beforeImage: CLINIC_IMAGES.cases.aestheticBefore,
-    afterImage: CLINIC_IMAGES.cases.aestheticAfter,
-    beforeAlt: 'Simulação ilustrativa antes de reabilitação com prótese sobre implantes',
-    afterAlt: 'Simulação ilustrativa após reabilitação com prótese protocolo sobre implantes',
-    isIllustrativeSimulation: true,
-  },
   {
     id: 'facetas-resina-01',
     category: 'facetas',
-    categoryLabel: 'Facetas e estética dentária',
+    categoryLabel: 'Facetas em resina',
     caseNumber: 'Caso 01',
     title: 'Facetas em resina',
     description:
-      'Fechamento conservador de diastema central e refinamento de proporções com textura natural.',
-    beforeImage: CLINIC_IMAGES.cases.veneerBefore,
-    afterImage: CLINIC_IMAGES.cases.veneerAfter,
-    beforeAlt: 'Simulação ilustrativa antes das facetas em resina com espaço entre incisivos',
-    afterAlt: 'Simulação ilustrativa após facetas em resina com fechamento harmônico',
-    isIllustrativeSimulation: true,
+      'Harmonização do formato, alinhamento estético e renovação do sorriso com acabamento natural.',
+    image: '/assets/aistudio/1_f48a79cb.png',
+    imageAlt: 'Resultado clínico de facetas em resina — antes e depois',
   },
   {
     id: 'facetas-resina-02',
     category: 'facetas',
-    categoryLabel: 'Facetas e estética dentária',
+    categoryLabel: 'Facetas em resina',
     caseNumber: 'Caso 02',
     title: 'Facetas em resina para harmonização do sorriso',
     description:
-      'Ajuste de contornos incisais e alinhamento visual preservando a identidade natural do sorriso.',
-    beforeImage: CLINIC_IMAGES.cases.aestheticBefore,
-    afterImage: CLINIC_IMAGES.cases.aestheticAfter,
-    beforeAlt: 'Simulação ilustrativa antes da harmonização com facetas em resina',
-    afterAlt: 'Simulação ilustrativa após harmonização do sorriso com facetas em resina',
-    isIllustrativeSimulation: true,
+      'Correção de proporções dentárias e luminosidade respeitando as características individuais.',
+    image: '/assets/aistudio/3_63b54301.png',
+    imageAlt: 'Resultado clínico de harmonização do sorriso com facetas em resina',
   },
   {
-    id: 'reabilitacao-porcelana-03',
+    id: 'facetas-resina-03',
     category: 'facetas',
-    categoryLabel: 'Facetas e estética dentária',
+    categoryLabel: 'Facetas em resina',
     caseNumber: 'Caso 03',
-    title: 'Reabilitação estética com facetas ou próteses em porcelana',
+    title: 'Reabilitação estética com facetas em resina',
     description:
-      'Planejamento estético e funcional com cerâmicas odontológicas de alta naturalidade e translucidez.',
-    beforeImage: CLINIC_IMAGES.cases.veneerBefore,
-    afterImage: CLINIC_IMAGES.cases.veneerAfter,
-    beforeAlt: 'Simulação ilustrativa antes da reabilitação estética em porcelana',
-    afterAlt: 'Simulação ilustrativa após reabilitação estética com facetas em porcelana',
-    imageClassBefore: 'scale-[1.06] object-center',
-    imageClassAfter: 'scale-[1.06] object-center',
-    isIllustrativeSimulation: true,
+      'Refinamento de contornos e uniformidade estética preservando a naturalidade do sorriso.',
+    image: '/assets/aistudio/2_66abac80.png',
+    imageAlt: 'Resultado clínico de reabilitação estética com facetas em resina',
+  },
+  {
+    id: 'implantes-01',
+    category: 'implantes',
+    categoryLabel: 'Implantes e reabilitação oral',
+    caseNumber: 'Caso 04',
+    title: 'Prótese protocolo sobre implantes',
+    description:
+      'Reabilitação fixa sobre implantes para recuperação da função mastigatória e segurança ao sorrir.',
+    image: '/assets/aistudio/5_d8c81bc0.png',
+    imageAlt: 'Resultado clínico de reabilitação total com prótese sobre implantes',
+  },
+  {
+    id: 'implantes-02',
+    category: 'implantes',
+    categoryLabel: 'Implantes e reabilitação oral',
+    caseNumber: 'Caso 05',
+    title: 'Reabilitação com múltiplos implantes',
+    description:
+      'Restabelecimento funcional e estético da região anterior devolvendo naturalidade ao sorriso.',
+    image: '/assets/aistudio/6_42c09be2.png',
+    imageAlt: 'Resultado clínico de reabilitação com múltiplos implantes dentários',
+  },
+  {
+    id: 'implantes-03',
+    category: 'implantes',
+    categoryLabel: 'Implantes e reabilitação oral',
+    caseNumber: 'Caso 06',
+    title: 'Reabilitação oral sobre implantes',
+    description:
+      'Planejamento individualizado para devolver estabilidade, conforto ao mastigar e harmonia.',
+    image: '/assets/aistudio/4_fb52d0e8.png',
+    imageAlt: 'Resultado clínico de reabilitação oral com implantes dentários',
   },
 ];
 

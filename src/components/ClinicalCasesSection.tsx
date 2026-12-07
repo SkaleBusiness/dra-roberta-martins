@@ -3,14 +3,14 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { motion } from 'motion/react';
 import { CLINICAL_CASES, CLINIC_CONFIG, CaseCategory } from '../config/clinic';
 import { buildWhatsAppUrl, handleWhatsAppNavigation, trackEvent } from '../utils/tracking';
-import { BeforeAfterSlider } from './BeforeAfterSlider';
+import { SafeImage } from './SafeImage';
 
 type FilterValue = 'todos' | CaseCategory;
 
 const FILTER_OPTIONS: Array<{ value: FilterValue; label: string }> = [
   { value: 'todos', label: 'TODOS' },
-  { value: 'implantes', label: 'IMPLANTES' },
   { value: 'facetas', label: 'FACETAS' },
+  { value: 'implantes', label: 'IMPLANTES' },
 ];
 
 export function ClinicalCasesSection() {
@@ -92,11 +92,11 @@ export function ClinicalCasesSection() {
               <span className="italic font-medium text-[#B99A6A]">uma nova história.</span>
             </h2>
             <p className="mt-4 text-[15px] sm:text-[16px] leading-[1.6] text-[#686868]">
-              Conheça as possibilidades da reabilitação oral e da odontologia estética. Arraste o controle central para comparar as simulações.
+              Conheça as possibilidades da reabilitação oral e da odontologia estética.
             </p>
           </motion.div>
 
-          {/* Filtros interativos: TODOS | IMPLANTES | FACETAS */}
+          {/* Filtros interativos: TODOS | FACETAS | IMPLANTES */}
           <div
             role="tablist"
             aria-label="Filtrar casos clínicos por categoria"
@@ -111,7 +111,7 @@ export function ClinicalCasesSection() {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => handleFilterChange(tab.value)}
-                  className={`px-4 sm:px-5 py-2.5 text-[11px] font-medium tracking-[0.16em] uppercase transition-all duration-200 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-[#C5A77B] ${
+                  className={`px-4 sm:px-5 py-2.5 text-[11px] font-medium tracking-[0.16em] uppercase transition-all duration-200 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-[#C5A77B] ${
                     isActive
                       ? 'bg-[#101010] text-[#FFFFFF]'
                       : 'text-[#686868] hover:text-[#101010]'
@@ -124,7 +124,7 @@ export function ClinicalCasesSection() {
           </div>
         </div>
 
-        {/* Grade Desktop & Tablet (md+) */}
+        {/* Grade Desktop & Tablet (md+) — 6 resultados em formato quadrado com animação suave */}
         <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-7 mt-10">
           {filteredCases.map((item, idx) => (
             <motion.article
@@ -132,18 +132,16 @@ export function ClinicalCasesSection() {
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.5, delay: idx * 0.05 }}
-              className="bg-[#FFFFFF] border border-[#C5A77B]/25 shadow-[0_18px_45px_-28px_rgba(16,16,16,0.16)] flex flex-col"
+              transition={{ duration: 0.5, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1] }}
+              className="group bg-[#FFFFFF] border border-[#C5A77B]/25 shadow-[0_18px_45px_-28px_rgba(16,16,16,0.16)] flex flex-col"
             >
-              <BeforeAfterSlider
-                beforeImage={item.beforeImage}
-                afterImage={item.afterImage}
-                beforeAlt={item.beforeAlt}
-                afterAlt={item.afterAlt}
-                imageClassBefore={item.imageClassBefore}
-                imageClassAfter={item.imageClassAfter}
-                isIllustrativeSimulation={item.isIllustrativeSimulation}
-              />
+              <div className="relative aspect-square w-full overflow-hidden bg-[#1C1C1C]">
+                <SafeImage
+                  src={item.image}
+                  alt={item.imageAlt}
+                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                />
+              </div>
 
               <div className="p-6 flex-1 flex flex-col">
                 <div className="flex items-center gap-2 text-[11px] tracking-[0.14em] uppercase text-[#B99A6A]">
@@ -179,19 +177,21 @@ export function ClinicalCasesSection() {
             className="flex gap-4 overflow-x-auto snap-x snap-mandatory no-scrollbar pb-2"
           >
             {filteredCases.map((item) => (
-              <article
+              <motion.article
                 key={item.id}
+                initial={{ opacity: 0, y: 12 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45 }}
                 className="snap-center shrink-0 w-[86vw] max-w-[360px] bg-[#FFFFFF] border border-[#C5A77B]/25 shadow-[0_16px_38px_-24px_rgba(16,16,16,0.16)] flex flex-col"
               >
-                <BeforeAfterSlider
-                  beforeImage={item.beforeImage}
-                  afterImage={item.afterImage}
-                  beforeAlt={item.beforeAlt}
-                  afterAlt={item.afterAlt}
-                  imageClassBefore={item.imageClassBefore}
-                  imageClassAfter={item.imageClassAfter}
-                  isIllustrativeSimulation={item.isIllustrativeSimulation}
-                />
+                <div className="relative aspect-square w-full overflow-hidden bg-[#1C1C1C]">
+                  <SafeImage
+                    src={item.image}
+                    alt={item.imageAlt}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
 
                 <div className="p-5 flex-1 flex flex-col">
                   <div className="flex items-center gap-2 text-[11px] tracking-[0.14em] uppercase text-[#B99A6A]">
@@ -208,7 +208,7 @@ export function ClinicalCasesSection() {
                     {item.description}
                   </p>
                 </div>
-              </article>
+              </motion.article>
             ))}
           </div>
 
@@ -244,7 +244,7 @@ export function ClinicalCasesSection() {
         {/* Observação ética obrigatória + Botão de conversão */}
         <div className="mt-10 pt-8 border-t border-[#101010]/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <p className="text-[13px] leading-relaxed text-[#686868] max-w-2xl">
-            Cada caso é individual. A indicação do tratamento e os resultados dependem das condições clínicas de cada paciente. As imagens apresentadas nesta etapa são simulações ilustrativas e estão preparadas para substituição por registros clínicos autorizados.
+            Cada caso é individual. A indicação do tratamento e os resultados dependem das condições clínicas de cada paciente.
           </p>
 
           <a
