@@ -1,0 +1,8 @@
+{
+  "name": "Dra. Roberta Martins – Odontologia",
+  "description": "Implantes dentários, facetas em resina e reabilitação oral em Rio Verde – GO. Atendimento humanizado e planejamento individualizado com a Dra. Roberta Martins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

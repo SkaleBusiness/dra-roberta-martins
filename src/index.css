@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Helvetica Neue", Helvetica, "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-pure-white: #FFFFFF;
+  --color-luxury-ivory: #F8F7F4;
+  --color-obsidian: #101010;
+  --color-charcoal: #1C1C1C;
+  --color-champagne: #C5A77B;
+  --color-classic-gold: #B99A6A;
+  --color-light-gold: #E8D8BD;
+  --color-soft-beige: #F1E9DC;
+  --color-muted-gray: #686868;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #101010;
+    background-color: #F8F7F4;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #E8D8BD 0%, #C5A77B 52%, #B99A6A 100%);
+}
+
+.gold-gradient-soft {
+  background: linear-gradient(155deg, #F8F7F4 0%, #F1E9DC 48%, #E8D8BD 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #D9C098 0%, #C5A77B 48%, #A88755 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom subtle range styling for clinical comparison slider */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

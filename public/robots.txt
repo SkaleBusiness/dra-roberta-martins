@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drarobertamartins.com.br/sitemap.xml
