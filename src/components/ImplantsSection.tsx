@@ -106,7 +106,7 @@ export function ImplantsSection() {
               className="bg-[#1C1C1C]/80 border border-[#C5A77B]/20 p-6 sm:p-7"
             >
               <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#C5A77B] mb-4">
-                Possibilidades em Implantodontia e Próteses
+                Possibilidades em Implantes e Próteses
               </p>
               <div className="divide-y divide-[#FFFFFF]/10">
                 {IMPLANT_TREATMENTS.map((item) => (

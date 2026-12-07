@@ -74,7 +74,7 @@ export function AboutSection() {
             </h2>
 
             <p className="mt-2 text-[17px] sm:text-[19px] font-serif italic text-[#B99A6A]">
-              Implantes dentários e odontologia estética.
+              Prótese dentária, ortodontia, implantes e estética do sorriso.
             </p>
 
             <div className="mt-6 space-y-4 text-[15px] sm:text-[16px] leading-[1.7] text-[#686868] max-w-2xl">
@@ -85,7 +85,7 @@ export function AboutSection() {
                 Meu trabalho é oferecer um atendimento humanizado, com planejamento individualizado e atenção a cada detalhe, buscando soluções que respeitem as necessidades e características de cada paciente.
               </p>
               <p>
-                Minha atuação é voltada à reabilitação oral, aos implantes dentários, às facetas em resina e porcelana e à recuperação da estética e funcionalidade do sorriso.
+                Minha atuação abrange prótese dentária, ortodontia, reabilitação oral, implantes dentários e facetas em resina e porcelana — realizando cada tratamento com excelência, precisão clínica e foco na recuperação da estética e da funcionalidade do sorriso.
               </p>
             </div>
 
@@ -108,7 +108,7 @@ export function AboutSection() {
               ))}
             </div>
 
-            {/* Campo editável preparado para o CRO-GO e especialidade confirmada */}
+            {/* Campo editável preparado para o CRO-GO após confirmação */}
             <p className="mt-6 pt-5 border-t border-[#C5A77B]/25 text-[12.5px] tracking-[0.04em] text-[#686868]">
               {CLINIC_CONFIG.croRegistry}
             </p>

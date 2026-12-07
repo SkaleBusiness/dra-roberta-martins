@@ -10,7 +10,7 @@ export interface ClinicConfig {
   whatsappNumber: string;
   whatsappDisplay: string;
   /**
-   * Preencha com o número oficial após confirmação da profissional (ex: "CRO-GO 12345 · Implantodontia").
+   * Preencha com o número oficial após confirmação da profissional (ex: "CRO-GO 12345").
    */
   croRegistry: string;
   /**
@@ -46,7 +46,7 @@ export const CLINIC_CONFIG: ClinicConfig = {
   state: 'Goiás',
   whatsappNumber: '556499989700',
   whatsappDisplay: '+55 64 9998-9700',
-  croRegistry: 'CRO-GO · Especialidade em Implantodontia (em confirmação oficial)',
+  croRegistry: 'CRO-GO (em confirmação oficial)',
   addressLine: 'Consultório em Rio Verde – Goiás (endereço oficial a confirmar)',
   instagramHandle: '@drarobertamartins',
   instagramUrl: 'https://instagram.com/',
