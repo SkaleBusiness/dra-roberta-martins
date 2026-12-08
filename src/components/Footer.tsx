@@ -116,16 +116,27 @@ export function Footer({ onOpenPrivacy, onResetConsent }: FooterProps) {
             href="https://www.instagram.com/skale.business/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Gestão de tráfego pago e desenvolvimento por Skale Business — Instagram"
-            className="inline-flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-2.5 text-[#E8D8BD]/80 hover:text-[#FFFFFF] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C5A77B]"
+            aria-label="Elaboração e gestão de tráfego pago por Skale Marketing — @skale.business no Instagram"
+            className="group inline-flex flex-wrap sm:flex-nowrap items-center justify-center gap-2.5 sm:gap-3 rounded-full bg-[#FFFFFF] text-[#101010] px-4 sm:px-5 py-2 shadow-[0_10px_28px_-12px_rgba(0,0,0,0.6)] border border-[#C5A77B]/35 hover:border-[#C5A77B] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C5A77B]"
           >
-            <span>Gestão de tráfego pago e desenvolvimento por Skale Business</span>
-            <img
-              src="/assets/aistudio/White_REd_Logo_Skale_e89ff7e1.png"
-              alt="Skale Business"
-              referrerPolicy="no-referrer"
-              className="h-5 sm:h-6 w-auto object-contain shrink-0"
-            />
+            <span className="text-[11.5px] sm:text-[12px] font-normal text-[#1C1C1C]">
+              Elaboração e gestão de tráfego pago por{' '}
+              <strong className="font-semibold text-[#101010]">Skale Marketing</strong>
+            </span>
+            <span aria-hidden="true" className="text-[#C5A77B] hidden sm:inline">
+              ·
+            </span>
+            <span className="text-[11.5px] sm:text-[12px] font-medium text-[#B99A6A] group-hover:text-[#101010] transition-colors">
+              @skale.business
+            </span>
+            <span className="inline-flex items-center justify-center w-[88px] h-7 rounded-full bg-[#101010] overflow-hidden shrink-0">
+              <img
+                src="/assets/aistudio/logomarca_skale_ef9afbc7.png"
+                alt="Skale Marketing"
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-contain scale-[2]"
+              />
+            </span>
           </a>
         </div>
       </div>
